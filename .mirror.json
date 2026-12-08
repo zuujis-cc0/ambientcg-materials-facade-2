@@ -1,5 +1,9 @@
 {
- "assets": {},
+ "assets": {
+  "Facade025A": "87cf8c04631404fa77850ab16939457778fc7b29",
+  "Facade025B": "c2a21c5eb73e03a1bfcc4bff38ba748824176b04",
+  "Facade025C": "a700cfb94fc9dbdea7870c76a5aab8837dff4e87"
+ },
  "license": "https://docs.ambientcg.com/license/",
  "site": "https://ambientcg.com",
  "source": "ambientcg",
